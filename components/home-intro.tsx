@@ -2,6 +2,7 @@
 
 import type { CSSProperties } from "react";
 import { useState } from "react";
+import { Logo } from "@/components/logo";
 
 const lines = [0, 1, 2];
 
@@ -15,7 +16,9 @@ export function HomeIntro() {
           <span key={line} className="intro__line" style={{ "--i": line } as CSSProperties} />
         ))}
       </div>
-      <p className="intro__name">Ella Marciano</p>
+      <div className="intro__heart">
+        <Logo />
+      </div>
     </div>
   );
 }

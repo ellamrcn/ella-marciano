@@ -8,7 +8,6 @@ import "./globals.css";
 const respira = Della_Respira({ subsets: ["latin"], weight: "400", variable: "--font-respira" });
 const brush = localFont({ src: "./fonts/brush-script.woff2", variable: "--font-brush", display: "block" });
 const kunstler = localFont({ src: "./fonts/kunstler.woff2", variable: "--font-kunstler", display: "block" });
-const ballpark = localFont({ src: "./fonts/ballpark.woff2", variable: "--font-ballpark", display: "block" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -38,7 +37,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${respira.variable} ${brush.variable} ${kunstler.variable} ${ballpark.variable}`}
+      className={`${respira.variable} ${brush.variable} ${kunstler.variable}`}
     >
       <body>
         <JsonLd data={siteJsonLd()} />
