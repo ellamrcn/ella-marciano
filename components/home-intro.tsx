@@ -3,7 +3,7 @@
 import type { CSSProperties } from "react";
 import { useState } from "react";
 
-const lines = [0, 1, 2, 3];
+const lines = [0, 1, 2];
 
 export function HomeIntro() {
   const [skipped, setSkipped] = useState(false);
