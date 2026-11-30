@@ -311,7 +311,7 @@ img {
 .intro__line {
   width: clamp(4px, 0.55vw, 9px);
   height: 100%;
-  background: var(--ink);
+  background: #000;
   translate: 0 -101%;
   animation: line-in 1.1s var(--ease-out) calc(var(--i) * 0.12s) forwards;
 }
@@ -329,7 +329,7 @@ img {
 .intro__name {
   position: relative;
   margin: 0;
-  color: var(--ink);
+  color: #000;
   font-family: var(--casino);
   font-size: clamp(2.6rem, 13vw, 12rem);
   line-height: 1;
