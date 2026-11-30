@@ -1,7 +1,7 @@
 import type { CSSProperties } from "react";
 
 const heartPath =
-  "M80 99C58 84 2 62 1 33 0.3 12 18 1 40 1 58 1 72 8 80 19 88 8 102 1 120 1 142 1 159.7 12 159 33 158 62 102 84 80 99Z";
+  "M100 172C70 148 8 112 8 58 8 28 30 8 58 8 78 8 92 20 100 36 108 20 122 8 142 8 170 8 192 28 192 58 192 112 130 148 100 172Z";
 
 const depthLayers = Array.from({ length: 8 }, (_, index) => index + 1);
 
@@ -10,8 +10,7 @@ function Heart({ className, layer }: { className: string; layer?: number }) {
     <svg
       className={className}
       style={layer ? ({ "--layer": layer } as CSSProperties) : undefined}
-      viewBox="-4 -4 168 108"
-      preserveAspectRatio="none"
+      viewBox="0 0 200 180"
       aria-hidden="true"
     >
       <path d={heartPath} />

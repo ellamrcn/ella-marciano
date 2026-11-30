@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  --paper: #95cfc9;
+  --paper: #c3f8f2;
   --peach: #f7cdaa;
-  --cherry: #8e0c22;
+  --cherry: #d01217;
   --navy: #161a5c;
   --red: #c8102e;
   --ink: #1c0b10;
@@ -87,7 +87,7 @@ img {
   justify-content: space-between;
   gap: 0.6rem;
   margin: 0;
-  font-size: clamp(1.15rem, 1.5vw, 1.5rem);
+  font-size: clamp(0.95rem, 1.15vw, 1.15rem);
   line-height: 1;
 }
 
@@ -464,7 +464,7 @@ img {
   margin: 0;
   padding: clamp(1.2rem, 2.6vw, 2.2rem) var(--gutter) 0;
   font-weight: 400;
-  font-size: clamp(1.15rem, 1.5vw, 1.5rem);
+  font-size: clamp(0.95rem, 1.15vw, 1.15rem);
   line-height: 1;
 }
 
@@ -538,7 +538,9 @@ img {
   position: relative;
   display: grid;
   place-items: center;
-  padding: 0.95em 1.25em 0.9em;
+  width: 6.1em;
+  aspect-ratio: 200 / 180;
+  padding-bottom: 1em;
   transform-style: preserve-3d;
   animation: logo-spin 7s linear infinite;
 }
@@ -552,7 +554,7 @@ img {
 }
 
 .logo__heart--depth {
-  fill: #4f0410;
+  fill: #7a0a0e;
   transform: translateZ(calc(var(--depth) * var(--layer) / -9));
 }
 
