@@ -93,7 +93,8 @@ img {
 
 .site-name__bill {
   position: relative;
-  width: clamp(30px, 2.6vw, 42px);
+  align-self: flex-start;
+  width: clamp(42px, 3.6vw, 60px);
   rotate: -14deg;
   filter: drop-shadow(0 3px 4px rgb(60 10 30 / 0.25));
 }
@@ -539,8 +540,8 @@ img {
   display: grid;
   place-items: center;
   width: 6.1em;
-  aspect-ratio: 200 / 180;
-  padding-bottom: 1em;
+  aspect-ratio: 1.6;
+  padding-bottom: 0.7em;
   transform-style: preserve-3d;
   animation: logo-spin 7s linear infinite;
 }

@@ -11,6 +11,7 @@ function Heart({ className, layer }: { className: string; layer?: number }) {
       className={className}
       style={layer ? ({ "--layer": layer } as CSSProperties) : undefined}
       viewBox="0 0 200 180"
+      preserveAspectRatio="none"
       aria-hidden="true"
     >
       <path d={heartPath} />
