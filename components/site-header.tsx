@@ -5,7 +5,6 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { personalCategories, sectionLinks } from "@/app/content";
 import { Logo } from "@/components/logo";
-import { Cutout } from "@/components/ornaments";
 
 export function SiteHeader() {
   const pathname = usePathname();
@@ -18,7 +17,6 @@ export function SiteHeader() {
         <Link href="/" className="site-name__link" aria-label="Ella Marciano, home">
           <Logo />
         </Link>
-        <Cutout name="hundred" className="site-name__bill" eager />
       </p>
 
       <nav className="site-nav" aria-label="Sections">

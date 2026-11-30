@@ -12,15 +12,15 @@ const place = ({ x, y, mx, my, r }: Spot) =>
   ({ "--x": x, "--y": y, "--mx": mx, "--my": my, "--r": r }) as CSSProperties;
 
 const spots = {
-  personal: { x: "36%", y: "30%", mx: "10%", my: "33%", r: "-4deg" },
-  clients: { x: "6%", y: "67%", mx: "6%", my: "66%", r: "-3deg" },
+  personal: { x: "36%", y: "30%", mx: "10%", my: "31%", r: "-4deg" },
+  clients: { x: "6%", y: "67%", mx: "6%", my: "64%", r: "-3deg" },
   me: { x: "70%", y: "24%", mx: "44%", my: "20%", r: "5deg" },
-  contact: { x: "66%", y: "84%", mx: "50%", my: "84%", r: "-6deg" },
+  contact: { x: "66%", y: "86%", mx: "44%", my: "87%", r: "-6deg" },
 } satisfies Record<string, Spot>;
 
 const categorySpots: Spot[] = [
-  { x: "22%", y: "48%", mx: "16%", my: "42%", r: "3deg" },
-  { x: "38%", y: "57%", mx: "6%", my: "50%", r: "-2deg" },
+  { x: "22%", y: "46%", mx: "16%", my: "43%", r: "3deg" },
+  { x: "38%", y: "55%", mx: "6%", my: "51%", r: "-2deg" },
   { x: "68%", y: "45%", mx: "58%", my: "41%", r: "6deg" },
 ];
 
@@ -29,7 +29,6 @@ export function HomeBoard() {
 
   return (
     <main className="board">
-      <img src="/images/objects/one-dollar.jpg" width={1000} height={427} alt="" className="board__bill" />
       <h1 className="board__name">
         <Logo />
       </h1>
