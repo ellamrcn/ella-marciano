@@ -12,7 +12,7 @@ export default function VideosPage() {
     <>
       <SiteHeader />
       <main className="page page--videos">
-        <h1 className="page__title hand-marker">Videos</h1>
+        <h1 className="visually-hidden">Videos</h1>
         {videosCredit ? <p className="page__lede">{videosCredit}</p> : null}
         <ol className="programme">
           {films.map((film, index) => (

@@ -10,7 +10,7 @@ export function ProjectIndex({ series }: { series: Series }) {
     <>
       <SiteHeader />
       <main className="page">
-        <h1 className="page__title hand-marker">{series.label}</h1>
+        <h1 className="visually-hidden">{series.label}</h1>
         {personalCredit ? <p className="page__lede">{personalCredit}</p> : null}
         <ul className="tiles">
           {series.projects.map((project, index) => {

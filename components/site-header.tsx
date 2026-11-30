@@ -11,6 +11,7 @@ export function SiteHeader() {
   const pathname = usePathname();
   const [personalOpen, setPersonalOpen] = useState(pathname.startsWith("/personal"));
   const current = (href: string) => (pathname === href || pathname === `${href}/` ? "page" : undefined);
+  const currentSection = (href: string) => current(href) ?? (pathname.startsWith(`${href}/`) ? "true" : undefined);
 
   return (
     <header className="site-header">
@@ -43,7 +44,7 @@ export function SiteHeader() {
         <ul id="personal-categories" className="categories" data-open={personalOpen} inert={!personalOpen}>
           {personalCategories.map((category, index) => (
             <li key={category.href} className="categories__item" style={{ animationDelay: `${index * 0.1}s` }}>
-              <Link href={category.href} className="categories__link" aria-current={current(category.href)}>
+              <Link href={category.href} className="categories__link" aria-current={currentSection(category.href)}>
                 {category.label}
               </Link>
             </li>
