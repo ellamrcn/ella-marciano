@@ -78,10 +78,19 @@ img {
 
 .site-name {
   display: flex;
-  justify-content: flex-end;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
   margin: 0;
   font-size: clamp(1.15rem, 1.5vw, 1.5rem);
   line-height: 1;
+}
+
+.site-name__bill {
+  position: relative;
+  width: clamp(30px, 2.6vw, 42px);
+  rotate: -14deg;
+  filter: drop-shadow(0 3px 4px rgb(60 10 30 / 0.25));
 }
 
 .site-nav__main,
@@ -450,7 +459,8 @@ img {
 .board__name {
   position: relative;
   display: flex;
-  justify-content: flex-end;
+  align-items: center;
+  justify-content: space-between;
   margin: 0;
   padding: clamp(1.2rem, 2.6vw, 2.2rem) var(--gutter) 0;
   font-weight: 400;

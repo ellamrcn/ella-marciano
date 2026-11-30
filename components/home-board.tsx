@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { personalCategories, sectionLinks } from "@/app/content";
 import { Logo } from "@/components/logo";
+import { Cutout } from "@/components/ornaments";
 
 type Spot = { x: string; y: string; mx: string; my: string; r: string };
 
@@ -31,6 +32,7 @@ export function HomeBoard() {
     <main className="board">
       <h1 className="board__name">
         <Logo />
+        <Cutout name="hundred" className="site-name__bill" eager />
       </h1>
       <nav aria-label="Sections">
         <ul className="board__words">
