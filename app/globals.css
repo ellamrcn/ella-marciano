@@ -1,8 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  --paper: #f7cdaa;
-  --gold: #857a26;
+  --paper: #95cfc9;
+  --peach: #f7cdaa;
+  --cherry: #8e0c22;
   --navy: #161a5c;
   --red: #c8102e;
   --ink: #1c0b10;
@@ -31,6 +32,7 @@ body {
   font-size: 1.125rem;
   line-height: 1.5;
   font-synthesis-style: none;
+  -webkit-text-stroke: 0.03em currentColor;
   -webkit-font-smoothing: antialiased;
   overflow-x: clip;
 }
@@ -61,6 +63,10 @@ img {
 .hand-marker {
   font-family: var(--marker);
   font-weight: 400;
+}
+
+:where(.hand-marker, .site-nav__link, .categories__link, .board__word, .dollar-mark, .lost__mark, .lost__title, .logo, .intro) {
+  -webkit-text-stroke: 0;
 }
 
 .prop {
@@ -286,7 +292,7 @@ img {
   display: grid;
   place-items: center;
   overflow: hidden;
-  background: var(--paper);
+  background: var(--peach);
   cursor: pointer;
   animation: intro-out 0.6s var(--ease-out) 3.3s forwards;
 }
@@ -323,7 +329,7 @@ img {
 .intro__name {
   position: relative;
   margin: 0;
-  color: var(--gold);
+  color: var(--cherry);
   font-family: var(--casino);
   font-size: clamp(2.6rem, 13vw, 12rem);
   line-height: 1;
@@ -586,7 +592,7 @@ img {
 }
 
 .logo__heart--depth {
-  fill: #9e0a22;
+  fill: #4f0410;
   transform: translateZ(calc(var(--depth) * var(--layer) / -9));
 }
 
@@ -596,10 +602,7 @@ img {
 
 .logo__heart--back,
 .logo__heart--front {
-  fill: #ff1438;
-  stroke: #ffc2cc;
-  stroke-width: 1.6;
-  filter: drop-shadow(0 0 0.05em #ff2448) drop-shadow(0 0 0.2em #ff1438) drop-shadow(0 0 0.6em rgb(255 20 56 / 0.75));
+  fill: var(--cherry);
 }
 
 .logo__name {
