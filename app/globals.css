@@ -9,7 +9,7 @@
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --gutter: clamp(1rem, 3.2vw, 3rem);
   --neon: 0 0 0.35em rgb(200 16 46 / 0.45);
-  --serif: var(--font-respira), Optima, "Times New Roman", serif;
+  --serif: var(--font-tipique), Optima, "Times New Roman", serif;
   --logo: var(--font-brush), "Brush Script MT", cursive;
   --marker: var(--font-sparkly), cursive;
   color-scheme: light;
@@ -29,7 +29,6 @@ body {
   font-size: 1.125rem;
   line-height: 1.5;
   font-synthesis-style: none;
-  -webkit-text-stroke: 0.03em currentColor;
   -webkit-font-smoothing: antialiased;
   overflow-x: clip;
 }
@@ -62,9 +61,6 @@ img {
   font-weight: 400;
 }
 
-:where(.hand-marker, .site-nav__link, .categories__link, .board__word, .dollar-mark, .lost__mark, .lost__title, .logo, .intro) {
-  -webkit-text-stroke: 0;
-}
 
 .visually-hidden {
   position: absolute;

@@ -1,11 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Della_Respira } from "next/font/google";
 import localFont from "next/font/local";
 import { descriptions, siteJsonLd, siteName, siteTitle, siteUrl } from "@/app/seo";
 import { JsonLd } from "@/components/json-ld";
 import "./globals.css";
 
-const respira = Della_Respira({ subsets: ["latin"], weight: "400", variable: "--font-respira" });
+const tipique = localFont({ src: "./fonts/tipique.woff2", variable: "--font-tipique", display: "swap" });
 const brush = localFont({ src: "./fonts/brush-script.woff2", variable: "--font-brush", display: "block" });
 const sparkly = localFont({ src: "./fonts/sparkly.woff2", variable: "--font-sparkly", display: "block" });
 
@@ -37,7 +36,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${respira.variable} ${brush.variable} ${sparkly.variable}`}
+      className={`${tipique.variable} ${brush.variable} ${sparkly.variable}`}
     >
       <body>
         <JsonLd data={siteJsonLd()} />

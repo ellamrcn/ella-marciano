@@ -161,6 +161,7 @@
 
 .client__role[data-bold="true"] {
   font-weight: 700;
+  -webkit-text-stroke: 0.04em currentColor;
 }
 
 .client__head .entry__images {
@@ -233,11 +234,6 @@
   font-size: 0.875rem;
 }
 
-.entry__role,
-.entry__details,
-.client__role:not([data-bold="true"]) {
-  -webkit-text-stroke: 0;
-}
 
 .page--me {
   display: grid;
