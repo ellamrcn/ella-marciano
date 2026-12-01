@@ -52,7 +52,23 @@
 }
 
 .tiles--gallery {
-  --row-h: clamp(300px, 36vw, 640px);
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(clamp(240px, 26vw, 420px), 1fr));
+  gap: clamp(1rem, 2vw, 2rem);
+}
+
+.tiles--gallery::after {
+  display: none;
+}
+
+.tiles--gallery .tile {
+  aspect-ratio: 4 / 5;
+}
+
+.tiles--gallery .tile__image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .programme {
@@ -305,7 +321,8 @@
   }
 
   .tiles--gallery {
-    --row-h: 46vw;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.8rem;
   }
 
   .page {
