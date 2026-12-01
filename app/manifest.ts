@@ -10,8 +10,8 @@ export default function manifest(): MetadataRoute.Manifest {
     description: descriptions.home,
     start_url: "/",
     display: "browser",
-    background_color: "#c3f8f2",
-    theme_color: "#c3f8f2",
+    background_color: "#f7cdaa",
+    theme_color: "#f7cdaa",
     icons: [
       { src: "/icon.png", sizes: "512x512", type: "image/png" },
       { src: "/apple-icon.png", sizes: "180x180", type: "image/png" },

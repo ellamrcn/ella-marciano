@@ -1,8 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --paper: #c3f8f2;
-  --peach: #f7cdaa;
+  --paper: #f7cdaa;
   --cherry: #d01217;
   --navy: #161a5c;
   --red: #c8102e;
@@ -12,7 +11,7 @@
   --neon: 0 0 0.35em rgb(200 16 46 / 0.45);
   --serif: var(--font-respira), Optima, "Times New Roman", serif;
   --logo: var(--font-brush), "Brush Script MT", cursive;
-  --marker: var(--font-kunstler), "Kunstler Script", cursive;
+  --marker: var(--font-sparkly), cursive;
   color-scheme: light;
 }
 
@@ -298,7 +297,7 @@ img {
   display: grid;
   place-items: center;
   overflow: hidden;
-  background: var(--peach);
+  background: var(--paper);
   cursor: pointer;
   animation: intro-out 0.6s var(--ease-out) 4s forwards;
 }

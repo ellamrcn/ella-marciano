@@ -71,6 +71,25 @@
   object-fit: contain;
 }
 
+.tiles--gallery:has(> .tile:nth-child(2):last-child) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.tiles--gallery:has(> .tile:only-child) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.tiles--gallery .tile:only-child {
+  aspect-ratio: auto;
+}
+
+.tiles--gallery .tile:only-child .tile__image {
+  width: 100%;
+  height: auto;
+  max-height: 85svh;
+  object-position: left top;
+}
+
 .programme {
   margin: 0;
   padding: 0;
